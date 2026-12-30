@@ -1,7 +1,9 @@
 {
     "hashFileVersion": "1.1.0",
-    "projectFileHash": "3cc7eda2538afcbe57d312e6e91971136ea370956c4dd3e873e5b6e040603454",
-    "cmakeFilesHash": "80552581ea3958eb7da5d0d328f450032a4e7936ac9897c75229ef0b5ec72a3a",
-    "cmakerVersion": "4.2.2",
-    "workspacePath": "c:/users/davec/git/modbustcp_x"
+    "projectFileHash": "198a9e297054e02e979eccc6c540af40acf6fbc6cba6d2d89dba232e4dd70244",
+    "cmakeFilesHash": "776a2d8821cee0bd5d22ac57d2faa6c2749007abea7e7f23dd7617023d4c27af",
+    "cmakerVersion": "7.1.0",
+    "workspacePath": "c:/users/davec/git/modbustcp_x",
+    "toolchainPath": "c:/program files/microchip/xc32/v5.00",
+    "compilerPath": "c:/program files/microchip/xc32/v5.00/bin/xc32-gcc"
 }

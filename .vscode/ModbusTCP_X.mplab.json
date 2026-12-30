@@ -1,5 +1,5 @@
 {
-    "version": "1.9",
+    "version": "1.10",
     "importedFrom": "ModbusTCP_X.X",
     "configurations": [
         {

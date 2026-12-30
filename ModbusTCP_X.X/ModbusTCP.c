@@ -17,8 +17,8 @@ static ModbusREG regs = {{0},{0},{0}};
 
 
 ////////////////////////////////////////////////////////////////////////////////
-//local scope variables and constants
-const char SERIAL_NUMBER[] = "1111" ;
+//local scope variables and constants this is the serial number of the device.
+const char SERIAL_NUMBER[] = "0913" ;
 
 ////////////////////////////////////////////////////////////////////////////////
 //global variable

@@ -3,6 +3,7 @@ include("${CMAKE_CURRENT_LIST_DIR}/file.cmake")
 
 set(ModbusTCP_X_default_library_list )
 
+set(OUTPUT_SUFFIX elf)
 # Handle files with suffix s, for group default-XC32
 if(ModbusTCP_X_default_default_XC32_FILE_TYPE_assemble)
 add_library(ModbusTCP_X_default_default_XC32_assemble OBJECT ${ModbusTCP_X_default_default_XC32_FILE_TYPE_assemble})
